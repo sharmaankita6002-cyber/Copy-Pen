@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f2e9"><title>Copy Pen | Handwriting Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><img id="brandLogo" src="logo-placeholder.svg" alt="Copy Pen logo"><span>Copy Pen</span></a>
+  <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#order">Place an order</a><a href="track.html">Track order</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">ONLINE HANDWRITING SERVICES</div>
+  <h1>Your words,<br><em>beautifully written.</em></h1>
+  <p>Neatly handwritten assignments, notes and study material—prepared with care and delivered digitally or physically.</p>
+  <a class="button" href="#order">Place your order</a>
+  <div class="hero-note">Simple ordering · Clear pricing · Personal service</div>
+</section>
+<section id="services" class="section">
+  <div class="section-heading"><div class="eyebrow">WHAT WE OFFER</div><h2>Writing, made easier.</h2></div>
+  <div class="cards">
+    <article class="service"><span class="number">01</span><h3>Normal handwriting</h3><p>Clean, readable handwritten pages.</p><strong>₹15 <small>/ page</small></strong></article>
+    <article class="service featured"><span class="number">02</span><h3>Assignments</h3><p>Organised handwritten academic assignments.</p><strong>₹17 <small>/ page</small></strong></article>
+    <article class="service"><span class="number">03</span><h3>Detailed notes</h3><p>Structured notes for easier revision.</p><strong>₹20 <small>/ page</small></strong></article>
+  </div>
+  <p class="fineprint">PDF delivery is free. Physical delivery is charged separately based on destination.</p>
+</section>
+<section id="how" class="section how"><div class="eyebrow">THE PROCESS</div><h2>Four simple steps.</h2><div class="steps"><div><b>01</b><h3>Share details</h3><p>Choose a service and upload your reference file.</p></div><div><b>02</b><h3>Confirm price</h3><p>We review your request and confirm the final amount.</p></div><div><b>03</b><h3>Make payment</h3><p>Pay using the payment method confirmed by Copy Pen.</p></div><div><b>04</b><h3>Receive work</h3><p>Get your completed work as a PDF or by physical delivery.</p></div></div></section>
+<section id="order" class="section order-section">
+  <div><div class="eyebrow">GET STARTED</div><h2>Place an order</h2><p>Fill in the details below. Your request will be sent to the Copy Pen team once the database is connected.</p><div class="notice">The amount shown is an estimate. Any physical delivery fee or special requirements will be confirmed before payment.</div></div>
+  <form id="orderForm" class="order-form">
+    <label>Your name<input name="name" required maxlength="100" placeholder="Full name"></label>
+    <label>WhatsApp number<input name="phone" required inputmode="tel" placeholder="+91 ..." pattern="[0-9+() -]{8,20}"></label>
+    <label>Email (optional)<input name="email" type="email" placeholder="you@example.com"></label>
+    <label>Service<select name="service" id="service" required><option value="normal">Normal handwriting — ₹15/page</option><option value="assignment">Assignment — ₹17/page</option><option value="notes">Detailed notes — ₹20/page</option></select></label>
+    <label>Subject / topic<input name="subject" required placeholder="e.g. Physics"></label>
+    <label>Number of pages<input name="pages" id="pages" type="number" min="1" max="500" value="1" required></label>
+    <label>Delivery method<select name="delivery" id="delivery"><option value="pdf">PDF delivery — Free</option><option value="physical">Physical delivery — extra charges</option></select></label>
+    <label id="addressWrap" class="hidden">Delivery address<textarea name="address" rows="3" placeholder="Full delivery address"></textarea></label>
+    <label>Upload reference file (optional)<input name="reference" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"></label>
+    <label>Instructions<textarea name="instructions" rows="3" placeholder="Paper size, handwriting style, deadline, etc."></textarea></label>
+    <div class="estimate"><span>Estimated writing cost</span><strong id="estimate">₹15</strong></div>
+    <button class="button full" type="submit">Submit order request</button>
+    <p id="formMessage" class="form-message" aria-live="polite"></p>
+    <p class="fineprint">Payment is arranged after the order details and final price are confirmed. Do not send OTPs or card PINs.</p>
+  </form>
+</section>
+<section class="contact"><div><div class="eyebrow">QUESTIONS?</div><h2>Let's talk.</h2><p>Message Copy Pen on WhatsApp for custom requests and order support.</p></div><a class="button outline" id="whatsappLink" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp us</a></section>
+</main>
+<footer>© <span id="year"></span> Copy Pen. Thoughtfully written.</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
