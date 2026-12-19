@@ -5,7 +5,7 @@
   3) Supabase and Razorpay values are configured only after backend setup.
 */
 window.COPY_PEN_CONFIG = {
-  LOGO_PATH: "logo.png",                 // <-- YOUR LOGO GOES HERE
+  LOGO_PATH: "https://photos.app.goo.gl/p8AgPDo2TqsL8wCQ7",                 // <-- YOUR LOGO GOES HERE
   WHATSAPP_NUMBER: "6002193415",                   // <-- e.g. 91XXXXXXXXXX
   SUPABASE_URL: "sb_publishable_nHfQA7qIKH777xMV_9r1FQ_xpDguuJP",                      // <-- Supabase Project URL
   SUPABASE_ANON_KEY: "sb_secret_imQYMO-zRUvlnnnTPrgKdA_8n_o1YEp",                 // <-- Supabase anon/public key only
